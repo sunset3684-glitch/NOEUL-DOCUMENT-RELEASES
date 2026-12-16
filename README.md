@@ -1,2 +1,58 @@
-# NOEUL-DOCUMENT-RELEASES
-Public releases of NOEUL Document Format, SDK, Viewer and Document Studio.
+# NOEUL Document Studio & NDF
+
+**문서를 작성하고, 관계와 수치를 탐색하고, 필요한 정보만 꺼내 보세요.** Studio에서 편집한 NDF 파일을 독립 Viewer로 읽거나 Python SDK로 처리할 수 있습니다.
+
+[English](README.en.md)　·　[정식 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 24 명세](docs/ndf/v24.0/)
+
+## 어떤 파일을 받으면 되나요?
+
+| 목적 | 다운로드 | 시작 방법 |
+|---|---|---|
+| 문서 작성·계산·편집 | **[Studio 28.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Studio-28.6-Windows-x64-NDF24.zip)** · 434 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
+| 문서 열람·검색·추출 | **[Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** · 285 MiB | Viewer 폴더의 `run-viewer.bat` 실행 |
+| 프로그램에서 직접 읽고 쓰기 | **[NDF 24.0 SDK](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/NDF-24.0-SDK.zip)** · 435 KiB | Python 3.13에서 [예제 실행](docs/ndf/v24.0/SDK.md) |
+
+Windows x64용 ZIP을 새 폴더에 모두 풀어 주세요. 실행 파일과 `_internal` 폴더는 함께 두세요. Visual C++ v14 x64 런타임 14.51.36247.0 이상이 필요합니다. 핵심 기능은 로그인 없이 오프라인으로 작동합니다.
+
+> **NDF 24 파일을 여는 경우**　앱 이름과 버전이 같아도 예전 빌드에서는 열리지 않을 수 있습니다. 위의 `NDF24.zip` 배포본을 사용하고 이전 Reader가 필요하면 원본을 보관하세요.
+
+## 한 문서에 담긴 세 가지 정보
+
+[복합 예제 다운로드](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/examples/density24-workforms.ndf)　·　[▶ Viewer 시연](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/05-media/demo.webm)　·　[단계별 안내](demos/05-media/)
+
+| FIBER · 경로 | WAVE · 표본 | MOSAIC · 영역 |
+|---|---|---|
+| [![서로 교차하는 경로와 끝점](demos/05-media/step-1.png)](demos/05-media/step-1.png) | [![시간에 따른 표본 값](demos/05-media/step-2.png)](demos/05-media/step-2.png) | [![네 개의 프로젝트 영역](demos/05-media/step-3.png)](demos/05-media/step-3.png) |
+
+Viewer에서 **Ctrl+O**로 예제를 열고 왼쪽 탐색기에서 항목을 바꿔 보세요. 중앙의 도형과 오른쪽 검사기가 선택한 객체에 맞춰 바뀝니다. **선택 추출**에서 벡터 두 개만 골라 JSON으로 저장할 수도 있습니다.
+
+## 따라 해 보기
+
+[데모 모음 ZIP 받기](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/archive/refs/heads/main.zip) → 압축 풀기 → **`gallery.html`** 열기. 추가 설치 없이 WebM을 지원하는 브라우저에서 한국어 자막과 함께 볼 수 있습니다. 이 ZIP에는 시연 자료와 문서가 들어 있습니다. 앱은 위의 정식 릴리스에서 받으세요.
+
+| 순서 | 데모와 단계별 이미지 | 앱 | 영상 | 자막 |
+|---|---|---|---|---|
+| 01 | [관찰 기록 작성과 재개방](demos/01-notes/) | Studio 28.6 | [▶ 20.6초](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/01-notes/demo.webm) | [한국어](demos/01-notes/ko.vtt) |
+| 02 | [목적 검색에서 교집합 계산까지](demos/02-intersection/) | Studio 28.6 | [▶ 15.1초](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/02-intersection/demo.webm) | [한국어](demos/02-intersection/ko.vtt) |
+| 03 | [키보드로 벡터 선택](demos/03-vector/) | Studio 28.6 | [▶ 11.9초](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/03-vector/demo.webm) | [한국어](demos/03-vector/ko.vtt) |
+| 04 | [순서와 관계, 계보 읽기](demos/04-relations/) | Viewer 26.6 | [▶ 13.7초](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/04-relations/demo.webm) | [한국어](demos/04-relations/ko.vtt) |
+| 05 | [경로와 파형, 영역 살펴보기](demos/05-media/) | Viewer 26.6 | [▶ 14.1초](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/05-media/demo.webm) | [한국어](demos/05-media/ko.vtt) |
+| 06 | [벡터 두 개만 JSON으로 추출](demos/06-extract/) | Viewer 26.6 | [▶ 13.6초](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/06-extract/demo.webm) | [한국어](demos/06-extract/ko.vtt) |
+| 07 | [NDF 24 무손실 압축과 검증](demos/07-density/) | Studio 28.6 | [▶ 14.2초](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/07-density/demo.webm) | [한국어](demos/07-density/ko.vtt) |
+
+## NDF 24.0 · INFORMATION DENSITY
+
+NDF 파일 관리자에서 **선택 파일 압축**을 누르고 새 파일로 저장하면 복원 검증 결과와 파일 크기를 볼 수 있습니다. FAST, BALANCED, HIGH, ULTRA, ADAPTIVE 모두 무손실 모드입니다.
+
+| 같은 입력으로 비교 | V23 | V24 ULTRA | 감소율 |
+|---|---:|---:|---:|
+| 프로젝트 예제 22건 | 147,506 B | 130,258 B | 11.69% |
+| 합성 자료 13건 | 3,899,568 B | 1,652,140 B | 57.63% |
+
+35개 파일을 합치면 55.96% 줄었습니다. 규칙적인 대형 수열이 합계에 큰 영향을 주었습니다. 저장·검증 누계는 5.72초에서 31.72초로 늘었습니다. 이미 압축된 자료는 절감 폭이 작고 파일에 따라 크기가 늘어날 수도 있습니다.
+
+[측정 조건과 한계](docs/ndf/v24.0/BENCHMARK.md)　·　[파일별 결과](docs/ndf/v24.0/sizes24.csv)　·　[예제 파일](examples/)　·　[문제 해결](HELP.md)
+
+## 파일 확인과 라이선스
+
+[SHA-256 목록](SHA256SUMS.txt)과 다운로드한 파일을 비교하세요. 대응 소스와 제3자 고지는 Windows ZIP에 포함됩니다. Studio와 Viewer는 [GPL-3.0-or-later](LICENSE), NDF 참조 구현과 자체 명세는 [MIT](LICENSES/MIT.txt)를 따릅니다. 구성 요소별 적용 범위는 각 배포본의 `LICENSING.md`를 확인하세요.

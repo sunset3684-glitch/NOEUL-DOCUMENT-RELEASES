@@ -1,0 +1,45 @@
+# NOEUL Document Studio & NDF
+
+[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0) · [SHA-256](SHA256SUMS.txt)
+
+Choose **[Studio 28.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Studio-28.6-Windows-x64-NDF24.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** to read, search and extract saved information. Both packages support NDF 24.0. Earlier builds with the same app version may lack this reader.
+
+Extract the entire Windows x64 ZIP. Keep the executable beside its runtime folder. Start `run.bat` in Studio or `run-viewer.bat` in Viewer. The system needs Visual C++ v14 x64 runtime 14.51.36247.0 or later. Core features work offline.
+
+## Try the Viewer
+
+Open the [multi-workform sample](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/examples/density24-workforms.ndf) with Ctrl+O. Pick FIBER, WAVE or MOSAIC from the document tree. The inspector follows each selection. To export two vectors, open the extraction dialog, filter by VECTOR, press Space on each row and review the limits before saving JSON. Preserve the original for future editing.
+
+[![A sample path and its endpoints](demos/05-media/step-1.png)](demos/05-media/)
+
+## Watch the demos
+
+[Download the gallery](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/archive/refs/heads/main.zip), extract it and open `gallery.html` locally. The videos show the Korean Windows UI, with English captions and separate Korean subtitles. The gallery archive contains documentation and media. Use the release links above for the applications.
+
+| # | WebM video | App | Illustrated guide |
+|---|---|---|---|
+| 01 | [Write, save and reopen a field note](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/01-notes/demo.webm) | Studio 28.6 | [Steps](demos/01-notes/) |
+| 02 | [Find SET and calculate an intersection](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/02-intersection/demo.webm) | Studio 28.6 | [Steps](demos/02-intersection/) |
+| 03 | [Navigate vector components with the keyboard](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/03-vector/demo.webm) | Studio 28.6 | [Steps](demos/03-vector/) |
+| 04 | [Read stages, linked records and lineage](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/04-relations/demo.webm) | Viewer 26.6 | [Steps](demos/04-relations/) |
+| 05 | [Explore paths, samples and regions](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/05-media/demo.webm) | Viewer 26.6 | [Steps](demos/05-media/) |
+| 06 | [Export two vectors as JSON](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/06-extract/demo.webm) | Viewer 26.6 | [Steps](demos/06-extract/) |
+| 07 | [Verify a lossless NDF 24 copy](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/raw/refs/heads/main/demos/07-density/demo.webm) | Studio 28.6 | [Steps](demos/07-density/) |
+
+## Use the SDK without Studio
+
+Extract the [Python SDK](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/NDF-24.0-SDK.zip). Open a terminal in its root and run the following commands with Python 3.13. Choose an unused name for each new file.
+
+```console
+python -m ndf_continuum.example24 demo.ndf --create --approve
+python -m ndf_continuum.example24 demo.ndf --validate
+python -m ndf_continuum.example24 demo.ndf --member document
+```
+
+A selected read checks only the requested blocks. Use full validation to inspect the complete archive. See the [SDK guide](docs/ndf/v24.0/SDK.md) and [NDF 24 physical format](docs/ndf/v24.0/README.md).
+
+## Storage and compatibility
+
+V24 ULTRA reduced total file bytes by 11.69% across 22 project fixtures and by 57.63% across 13 synthetic cases. Regular sequences strongly influenced the combined result. Verified writes took 31.72 s versus 5.72 s for V23 across the 35 inputs. [Per-file results](docs/ndf/v24.0/sizes24.csv). A different document may grow. Keep original files for older readers.
+
+Windows packages include corresponding source and third-party notices. See [GPL-3.0-or-later](LICENSE) for Studio and Viewer, [MIT](LICENSES/MIT.txt) for the NDF reference implementation and specification, and the package licensing notes for the scope of each license.

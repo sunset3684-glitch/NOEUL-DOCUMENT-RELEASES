@@ -1,0 +1,10 @@
+*.ndf binary
+*.webm binary
+*.png binary
+*.csv -text
+*.vtt text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+SHA256SUMS.txt -text
+LICENSE -text
+LICENSES/* -text
