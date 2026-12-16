@@ -2,19 +2,27 @@
 
 **문서를 작성하고, 관계와 수치를 탐색하고, 필요한 정보만 꺼내 보세요.** Studio에서 편집한 NDF 파일을 독립 Viewer로 읽거나 Python SDK로 처리할 수 있습니다.
 
-[English](README.en.md)　·　[정식 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 24 명세](docs/ndf/v24.0/)
+[English](README.en.md)　·　[Studio 29.0 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.0)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 24 명세](docs/ndf/v24.0/)
 
 ## 어떤 파일을 받으면 되나요?
 
 | 목적 | 다운로드 | 시작 방법 |
 |---|---|---|
-| 문서 작성·계산·편집 | **[Studio 28.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Studio-28.6-Windows-x64-NDF24.zip)** · 434 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
+| 문서 편집·독립 프로그램 제작 | **[Studio 29.0](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.0/Studio-29.0-Windows-x64-NDF24.zip)** · 683 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
 | 문서 열람·검색·추출 | **[Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** · 285 MiB | Viewer 폴더의 `run-viewer.bat` 실행 |
 | 프로그램에서 직접 읽고 쓰기 | **[NDF 24.0 SDK](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/NDF-24.0-SDK.zip)** · 435 KiB | Python 3.13에서 [예제 실행](docs/ndf/v24.0/SDK.md) |
 
 Windows x64용 ZIP을 새 폴더에 모두 풀어 주세요. 실행 파일과 `_internal` 폴더는 함께 두세요. Visual C++ v14 x64 런타임 14.51.36247.0 이상이 필요합니다. 핵심 기능은 로그인 없이 오프라인으로 작동합니다.
 
 > **NDF 24 파일을 여는 경우**　앱 이름과 버전이 같아도 예전 빌드에서는 열리지 않을 수 있습니다. 위의 `NDF24.zip` 배포본을 사용하고 이전 Reader가 필요하면 원본을 보관하세요.
+
+## Studio 29.0으로 첫 계산기 만들기
+
+1. **파일 → 독립 프로그램 만들기…**에서 **계산**을 선택하세요. **미리보기 → 실행**을 누르면 기본값으로 10 × 2 + 5 = 25가 나옵니다.
+2. 입력 이름과 기본값을 수정하세요. **검사**에서 연결과 파일 권한을 확인한 뒤 **다른 이름 저장**으로 설계 파일을 보관하세요.
+3. **EXE + ZIP 만들기**를 누르세요. 새 폴더의 `app/Program.exe`로 실행하거나 `Portable.zip` 전체를 풀어 사용하세요. 프로그램을 수정할 때는 Studio에서 `design.sgo.json`을 다시 여세요.
+
+분석, 단위 변환, 문서 생성, 검증, 조건 분기, 반복, 최적화, 교육용 그래프, SVG, SET·VECTOR 연산, 표 정제와 집계까지 12종 설계에서 시작할 수 있습니다. 빌드는 등록된 연산과 공통 Windows 런타임을 사용합니다. [설계·데이터 보존과 실행 환경 안내](HELP.md#프로그램-만들기)를 확인하세요.
 
 ## 한 문서에 담긴 세 가지 정보
 

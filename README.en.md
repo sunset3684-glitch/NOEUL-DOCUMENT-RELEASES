@@ -1,10 +1,16 @@
 # NOEUL Document Studio & NDF
 
-[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0) · [SHA-256](SHA256SUMS.txt)
+[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.0) · [SHA-256](SHA256SUMS.txt)
 
-Choose **[Studio 28.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Studio-28.6-Windows-x64-NDF24.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** to read, search and extract saved information. Both packages support NDF 24.0. Earlier builds with the same app version may lack this reader.
+Choose **[Studio 29.0](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.0/Studio-29.0-Windows-x64-NDF24.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** to read, search and extract saved information. Both packages support NDF 24.0. Earlier builds with the same app version may lack this reader.
 
 Extract the entire Windows x64 ZIP. Keep the executable beside its runtime folder. Start `run.bat` in Studio or `run-viewer.bat` in Viewer. The system needs Visual C++ v14 x64 runtime 14.51.36247.0 or later. Core features work offline.
+
+## Build your first calculator
+
+Open **File → 독립 프로그램 만들기…** in Studio. Select the calculation template, then choose **미리보기 → 실행**. The default expression returns 25 for an input of 10. Edit the form and save the design before choosing **EXE + ZIP 만들기**. Start `app/Program.exe` or extract the complete `Portable.zip`. Keep `genesis-runtime.zip` next to the Studio folder for subsequent builds.
+
+The twelve starting designs cover calculations, analysis, unit conversion, document generation, validation, decisions, simulations, optimization, educational plots, SVG graphics, SET and VECTOR operations, and table processing. Programs use a shared runtime with registered operations. To revise one, open `design.sgo.json`, keep the input schema compatible and build to a new folder. Keep saved NDF data separate.
 
 ## Try the Viewer
 

@@ -4,7 +4,7 @@
 
 ### 다운로드한 ZIP에서 실행 파일이 보이지 않습니다
 
-GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [릴리스의 Assets](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)에서 `Studio-28.6-Windows-x64-NDF24.zip` 또는 `Viewer-26.6-Windows-x64-NDF24.zip`을 선택하세요.
+GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.0](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.0)에서 `Studio-29.0-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
 
 ### 다운로드한 파일을 확인하고 싶습니다
 
@@ -29,3 +29,17 @@ NDF 24를 지원하는 빌드를 사용하세요. 이전 버전으로 전달해�
 ### 영상이 다운로드되거나 자막이 보이지 않습니다
 
 WebM을 지원하는 브라우저에서 파일을 여세요. 한국어 안내가 필요하면 [데모 모음](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/archive/refs/heads/main.zip)을 모두 풀고 `gallery.html`을 엽니다. 개별 VTT 파일과 [단계별 이미지](demos/)도 제공됩니다.
+
+## 프로그램 만들기
+
+### 실행은 되는데 새 프로그램을 만들 수 없습니다
+
+Studio 배포 ZIP을 전부 풀어 놓았는지 확인하세요. `genesis-runtime.zip`은 Studio 폴더와 같은 높이에 압축된 상태로 둡니다. 기존 배포본에서 꺼낸 런타임과 섞지 마세요. 새로 만드는 프로그램의 기본 입력으로 실제 검산이 진행되므로 **미리보기**에서 기본값으로 실행해 보세요. 출력 폴더가 이미 있다면 다른 위치를 선택하세요.
+
+### 생성한 EXE를 옮기면 실행되지 않습니다
+
+공통 실행 파일은 초기 데이터와 설계, 런타임을 함께 사용합니다. `Portable.zip`을 새 폴더에 모두 풀어 실행하세요. 출처가 확인된 프로그램만 사용하세요. EXE의 해시가 같아도 동봉된 설계는 다를 수 있으므로 전체 ZIP 해시를 확인하세요.
+
+### 새 버전에서 이전 데이터를 열고 싶습니다
+
+설계에서 NDF 데이터 열기와 새 파일 저장을 허용하세요. 미리보기에서는 파일 입출력을 제공하지 않습니다. 프로그램을 다시 만들 때 기존 설계를 열고 이름, 표시 방식과 버전만 바꿔 시작하세요. 새 설계를 선택하면 프로그램 ID가 달라집니다. 입력 키, 자료형, 단위, 선택지, 슬라이더 범위, 누적 상태 키가 달라지면 이전 파일을 불러올 수 없습니다. 원본은 보관하고 계산 결과는 새 파일에 저장하세요.
