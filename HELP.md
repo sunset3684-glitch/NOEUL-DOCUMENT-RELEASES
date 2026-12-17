@@ -4,7 +4,7 @@
 
 ### 다운로드한 ZIP에서 실행 파일이 보이지 않습니다
 
-GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.4](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.4)에서 `Studio-29.4-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
+GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.5](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.5)에서 `Studio-29.5-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
 
 ### 다운로드한 파일을 확인하고 싶습니다
 
@@ -81,3 +81,12 @@ Studio 배포 ZIP을 전부 풀어 놓았는지 확인하세요. `genesis-runtim
 **실행이 막히면** 현재 상태와 이벤트 이력을 확인하세요. 잘못된 입력을 수정하고 복구한 뒤 실행하세요. 우선순위가 같은 규칙이 충돌하거나 반응이 반복될 경우 설계로 돌아가 조건을 구분하세요. 안정성 검사는 화면에 표시된 범위만 탐색합니다.
 
 **모델을 변경했다면** 기존 프로그램과 세션을 함께 보관하세요. 다른 모델의 세션을 강제로 불러오지 않습니다.
+
+
+## 배포 최적화
+
+**SIZE FIRST**는 포터블 ZIP 크기, **MEMORY FIRST**는 최대 작업 집합, **SPEED FIRST**는 시작과 첫 결과 및 작업 시간을 우선합니다. **BALANCED**는 여러 비용을 함께 비교하며 **ADAPTIVE**는 상태 전이 유무에 따라 가중치를 조정합니다.
+
+**일반 구성이 필요하면** STANDARD 또는 ADVANCED에서 경량 구성 비교를 해제하세요. 제작한 설계와 세션을 따로 보관하고 새 결과를 다른 폴더에 저장하세요. 보고서 optimization.ndf는 Viewer에서 열 수 있습니다. 실행하려면 app 폴더 전체 또는 Portable.zip을 풀어 Program.exe를 실행하세요.
+
+**측정 범위** · 계산, 통계, 문서, SET/VECTOR, 순차 합성, 입력 변환, 재고, 다중 입력의 동일 설계를 사용했습니다. Windows x64에서 29.4와 29.5 SIZE FIRST 프로그램을 각각 세 번 교대로 실행해 설계별 중앙값을 비교했습니다. 파일 캐시는 비우지 않았고 일부 빌드와 회귀 검사가 동시에 진행됐습니다. 8개 설계의 중앙값을 다시 요약하면 시작부터 첫 결과까지 2.10초에서 2.05초로 줄었고, 실행 버튼을 누른 뒤 결과 표시까지는 152ms에서 216ms로 늘었습니다. SET/VECTOR 예제에서는 시작부터 첫 결과까지도 느려졌습니다. 프로그램별 1회 빌드 시간의 중앙값은 22.1초에서 63.7초로 늘었습니다. 전체 입력 범위의 결과를 보장하는 수치는 아닙니다.

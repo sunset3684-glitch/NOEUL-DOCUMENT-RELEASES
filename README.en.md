@@ -1,10 +1,16 @@
 # NOEUL Document Studio & NDF
 
-[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.4) · [SHA-256](SHA256SUMS.txt)
+[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.5) · [SHA-256](SHA256SUMS.txt)
 
-Choose **[Studio 29.4](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.4/Studio-29.4-Windows-x64-NDF24.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** to read, search and extract saved information. Both packages support NDF 24.0. Earlier builds with the same app version may lack this reader.
+Choose **[Studio 29.5](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.5/Studio-29.5-Windows-x64-NDF24.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** to read, search and extract saved information. Both packages support NDF 24.0. Earlier builds with the same app version may lack this reader.
 
 Extract the entire Windows x64 ZIP. Keep the executable beside its runtime folder. Start `run.bat` in Studio or `run-viewer.bat` in Viewer. The system needs Visual C++ v14 x64 runtime 14.51.36247.0 or later. Core features work offline.
+
+## Compare builds for a standalone program
+
+Choose **파일 → 독립 프로그램 만들기… → 배포 최적화**. Select **SIZE FIRST** for the smallest verified ZIP, then choose **EXE + ZIP 만들기**. Compare the folder size, memory, startup and first result before saving. Keep the entire extracted folder together.
+
+Across eight example designs on Windows x64, the combined size of generated ZIPs fell by 30.61% compared with Studio 29.4. Building both candidates takes longer, and the time from clicking Run to seeing output increased in these trials. The sample describes generated programs, not the Studio download. Results depend on the design and machine.
 
 ## Disable shipping when inventory runs out
 
@@ -22,7 +28,7 @@ Choose **연결 검사 및 실행**. The two results should be 25 and 75. Apply 
 
 ## Derive an application from a document
 
-In Studio 29.4, create a table with the headers **상품명**, **수량**, and **단가** (product, quantity and unit price). Add a row with **Notebook**, **12**, and **8**. Open **File → 독립 프로그램 만들기… → 현재 문서에서 설계 도출…**. Compare search, statistics and a proposed amount calculation. The last option returns 96. The proposal is labelled separately because the table contains no formula.
+In Studio 29.5, create a table with the headers **상품명**, **수량**, and **단가** (product, quantity and unit price). Add a row with **Notebook**, **12**, and **8**. Open **File → 독립 프로그램 만들기… → 현재 문서에서 설계 도출…**. Compare search, statistics and a proposed amount calculation. The last option returns 96. The proposal is labelled separately because the table contains no formula.
 
 Run the preview, review its inputs and limits, then approve the chosen design. Keep the original document with the saved design. Studio checks the source revision before building. A packaged application runs from its own copy.
 
