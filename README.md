@@ -2,13 +2,13 @@
 
 **문서를 작성하고, 관계와 수치를 탐색하고, 필요한 정보만 꺼내 보세요.** Studio에서 편집한 NDF 파일을 독립 Viewer로 읽거나 Python SDK로 처리할 수 있습니다.
 
-[English](README.en.md)　·　[Studio 29.1 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.1)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 24 명세](docs/ndf/v24.0/)
+[English](README.en.md)　·　[Studio 29.2 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.2)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 24 명세](docs/ndf/v24.0/)
 
 ## 어떤 파일을 받으면 되나요?
 
 | 목적 | 다운로드 | 시작 방법 |
 |---|---|---|
-| 문서 편집·독립 프로그램 제작 | **[Studio 29.1](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.1/Studio-29.1-Windows-x64-NDF24.zip)** · 683 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
+| 문서 편집·독립 프로그램 제작 | **[Studio 29.2](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.2/Studio-29.2-Windows-x64-NDF24.zip)** · 683 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
 | 문서 열람·검색·추출 | **[Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** · 285 MiB | Viewer 폴더의 `run-viewer.bat` 실행 |
 | 프로그램에서 직접 읽고 쓰기 | **[NDF 24.0 SDK](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/NDF-24.0-SDK.zip)** · 435 KiB | Python 3.13에서 [예제 실행](docs/ndf/v24.0/SDK.md) |
 
@@ -16,9 +16,20 @@ Windows x64용 ZIP을 새 폴더에 모두 풀어 주세요. 실행 파일과 `_
 
 > **NDF 24 파일을 여는 경우**　앱 이름과 버전이 같아도 예전 빌드에서는 열리지 않을 수 있습니다. 위의 `NDF24.zip` 배포본을 사용하고 이전 Reader가 필요하면 원본을 보관하세요.
 
+## 계산기 두 개를 연결해 75 얻기
+
+**파일 → 독립 프로그램 만들기…**에서 계산 설계를 열고 아래 순서대로 진행하세요.
+
+1. 곱할 값에 3, 더할 값에 0을 입력합니다. **다른 이름 저장**으로 triple.sgo.json을 만듭니다.
+2. 계산 유형의 **새 설계**를 선택합니다. 기본값 10, 2, 5를 유지합니다.
+3. **프로그램 합성… → 설계 추가…**에서 방금 저장한 파일을 선택합니다. **순차 연결**을 눌러 B.x에 A.result를 연결합니다.
+4. **연결 검사 및 실행**에서 A의 결과 25와 B의 결과 75를 확인합니다. **검토한 설계 적용** 후 필요하면 **EXE + ZIP 만들기**를 선택합니다.
+
+프로그램에는 원본 설계와 기본값도 포함됩니다. 공유할 때는 선택하지 않은 결과의 정보까지 확인하세요. [연결·상태·권한 도움말](HELP.md#프로그램-합성)
+
 ## 문서에서 프로그램 만들기
 
-Studio 29.1에서 표에 **상품명 · 수량 · 단가**를 열 제목으로 넣고 다음 행에 **노트 · 12 · 8**을 입력하세요. **파일 → 독립 프로그램 만들기… → 현재 문서에서 설계 도출…**에서 같은 표를 여러 목적으로 살펴볼 수 있습니다.
+Studio 29.2에서 표에 **상품명 · 수량 · 단가**를 열 제목으로 넣고 다음 행에 **노트 · 12 · 8**을 입력하세요. **파일 → 독립 프로그램 만들기… → 현재 문서에서 설계 도출…**에서 같은 표를 여러 목적으로 살펴볼 수 있습니다.
 
 | 보고 싶은 결과 | 고를 후보 | 확인할 점 |
 |---|---|---|

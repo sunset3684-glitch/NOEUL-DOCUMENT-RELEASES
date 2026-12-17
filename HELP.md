@@ -4,7 +4,7 @@
 
 ### 다운로드한 ZIP에서 실행 파일이 보이지 않습니다
 
-GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.1](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.1)에서 `Studio-29.1-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
+GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.2](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.2)에서 `Studio-29.2-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
 
 ### 다운로드한 파일을 확인하고 싶습니다
 
@@ -52,3 +52,14 @@ Studio 배포 ZIP을 전부 풀어 놓았는지 확인하세요. `genesis-runtim
 **검산 결과의 차이가 궁금합니다.** 원본 기준값 일치는 이번 기본 입력에서 대조가 끝났다는 뜻입니다. 기본값 실행 확인은 같은 입력을 비교할 원본 결과가 없다는 뜻입니다. 두 경우 모두 후보 선택과 빌드 승인은 별도로 진행합니다.
 
 **후보가 없습니다.** 원본 범위를 전체로, 목적을 미정으로 돌려놓고 제한 사유를 확인하세요. 보호 계약과 필요한 참조를 그대로 옮길 수 없는 도구는 생성 대상에서 제외됩니다. WEAVE와 시간 기록에서는 선택한 연결과 사건을 읽고 검색할 수 있습니다. 편집은 원본 문서에서 진행하세요.
+
+
+## 프로그램 합성
+
+**어떤 파일을 추가하나요?** Studio에서 저장한 .sgo.json 설계를 사용합니다. 합성한 설계를 다시 수정하려면 설계 창의 열기에서 .sgo.json 또는 근거 NDF를 엽니다.
+
+**값을 연결할 수 없습니다.** 출력과 입력의 자료형, 단위와 실행 순서를 확인하세요. 조건부 결과를 항상 실행되는 입력에 연결하면 결과가 비는 경우가 있어 차단됩니다. 같은 조건을 지정하거나 입력을 분리하세요.
+
+**기존 사용자 데이터가 보이지 않습니다.** 각 누적값은 독립적입니다. 입력이나 연결 구조가 달라지면 이전 세션을 자동으로 변환하지 않습니다. 기존 설계와 세션을 보관하세요. 모든 원본에서 공통으로 허용하는 세션 권한만 선택할 수 있습니다.
+
+**원본이 바뀌었습니다.** 원본 비교에서 새 파일을 선택하고 변경에 영향을 받는 연결을 확인하세요. 보관한 복제본은 자동으로 갱신되지 않습니다.

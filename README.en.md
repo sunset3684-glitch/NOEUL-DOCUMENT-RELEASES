@@ -1,14 +1,20 @@
 # NOEUL Document Studio & NDF
 
-[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.1) · [SHA-256](SHA256SUMS.txt)
+[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.2) · [SHA-256](SHA256SUMS.txt)
 
-Choose **[Studio 29.1](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.1/Studio-29.1-Windows-x64-NDF24.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** to read, search and extract saved information. Both packages support NDF 24.0. Earlier builds with the same app version may lack this reader.
+Choose **[Studio 29.2](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.2/Studio-29.2-Windows-x64-NDF24.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** to read, search and extract saved information. Both packages support NDF 24.0. Earlier builds with the same app version may lack this reader.
 
 Extract the entire Windows x64 ZIP. Keep the executable beside its runtime folder. Start `run.bat` in Studio or `run-viewer.bat` in Viewer. The system needs Visual C++ v14 x64 runtime 14.51.36247.0 or later. Core features work offline.
 
+## Connect two calculators
+
+In **File → 독립 프로그램 만들기…**, save a calculation with multiplier 3 and offset 0 as triple.sgo.json. Start a new calculation with the defaults 10, 2 and 5. Open **프로그램 합성…**, add the saved design and choose **순차 연결**. The B.x input should receive A.result.
+
+Choose **연결 검사 및 실행**. The two results should be 25 and 75. Apply the reviewed design, then use **EXE + ZIP 만들기**. Keep the entire extracted folder together. Review all source designs and default data before sharing. The package includes the full design snapshots, including unselected definitions.
+
 ## Derive an application from a document
 
-In Studio 29.1, create a table with the headers **상품명**, **수량**, and **단가** (product, quantity and unit price). Add a row with **Notebook**, **12**, and **8**. Open **File → 독립 프로그램 만들기… → 현재 문서에서 설계 도출…**. Compare search, statistics and a proposed amount calculation. The last option returns 96. The proposal is labelled separately because the table contains no formula.
+In Studio 29.2, create a table with the headers **상품명**, **수량**, and **단가** (product, quantity and unit price). Add a row with **Notebook**, **12**, and **8**. Open **File → 독립 프로그램 만들기… → 현재 문서에서 설계 도출…**. Compare search, statistics and a proposed amount calculation. The last option returns 96. The proposal is labelled separately because the table contains no formula.
 
 Run the preview, review its inputs and limits, then approve the chosen design. Keep the original document with the saved design. Studio checks the source revision before building. A packaged application runs from its own copy.
 
