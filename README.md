@@ -2,19 +2,25 @@
 
 **문서를 작성하고, 관계와 수치를 탐색하고, 필요한 정보만 꺼내 보세요.** Studio에서 편집한 NDF 파일을 독립 Viewer로 읽거나 Python SDK로 처리할 수 있습니다.
 
-[English](README.en.md)　·　[Studio 29.6 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.6)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 25 명세](docs/ndf/v25.0/)
+[English](README.en.md)　·　[Studio 30.0 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v30.0)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 25 명세](docs/ndf/v25.0/)
 
 ## 어떤 파일을 받으면 되나요?
 
 | 목적 | 다운로드 | 시작 방법 |
 |---|---|---|
-| 문서 편집·독립 프로그램 제작 | **[Studio 29.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.6/Studio-29.6-Windows-x64-NDF24.zip)** · 707 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
+| 문서 편집·프로그램·디지털 현실 제작 | **[Studio 30.0](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v30.0/Studio-30.0-Windows-x64-NDF25.zip)** · 734 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
 | 문서 열람·검색·추출 | **[Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v25.0/Viewer-26.6-Windows-x64-NDF25.zip)** · 286 MiB | Viewer 폴더의 `run-viewer.bat` 실행 |
 | 프로그램에서 직접 읽고 쓰기 | **[NDF 25.0 SDK](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v25.0/NDF-25.0-SDK.zip)** · 1.41 MiB | Python 3.13에서 [예제 실행](docs/ndf/v25.0/SDK.md) |
 
 Windows x64용 ZIP을 새 폴더에 모두 풀어 주세요. 실행 파일과 `_internal` 폴더는 함께 두세요. Visual C++ v14 x64 런타임 14.51.36247.0 이상이 필요합니다. 핵심 기능은 로그인 없이 오프라인으로 작동합니다.
 
-**NDF 25 파일**은 위의 독립 Viewer에서 열 수 있습니다. Studio 29.6과 Studio에 동봉된 Viewer는 NDF 24까지 지원합니다.
+## Studio 30.0 · DIGITAL REALITY
+
+**파일 → 디지털 현실 만들기…**에서 자원 처리를 선택하고 구조를 검사하세요. 실행을 승인한 뒤 일시 정지하고 사건별로 자원의 이동을 살펴볼 수 있습니다. `examples/processing.ndf`에서는 세 단계 후의 값 70, 10, 10, 10을 확인하세요. 원래 총량 100이 유지됩니다.
+
+[환경 제작과 독립 실행·재빌드 안내](docs/nds/v30.0/) · [Viewer 안내](docs/nds/v30.0/Viewer.md)
+
+NDF 25 환경 파일을 여는 것만으로 사건이나 프로그램이 실행되지 않습니다. 별도 프로세스 실행은 지원되는 Genesis 수치 설계와 로컬 통신 범위로 제한합니다.
 
 ## NDF 25.0 · REALITY FORMAT
 

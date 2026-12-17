@@ -1,10 +1,14 @@
 # NOEUL Document Studio & NDF
 
-[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.6) · [SHA-256](SHA256SUMS.txt)
+[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v30.0) · [SHA-256](SHA256SUMS.txt)
 
-Choose **[Studio 29.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.6/Studio-29.6-Windows-x64-NDF24.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v25.0/Viewer-26.6-Windows-x64-NDF25.zip)** to read, search and extract saved information. Use the standalone NDF25 build for Reality Format files. Studio 29.6 and its bundled Viewer support up to NDF 24.0.
+Choose **[Studio 30.0](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v30.0/Studio-30.0-Windows-x64-NDF25.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v25.0/Viewer-26.6-Windows-x64-NDF25.zip)** to read, search and extract saved information. Studio 30.0 and the NDF25 Viewer can both open Reality Format files.
 
 Extract the entire Windows x64 ZIP. Keep the executable beside its runtime folder. Start `run.bat` in Studio or `run-viewer.bat` in Viewer. The system needs Visual C++ v14 x64 runtime 14.51.36247.0 or later. Core features work offline.
+
+## Create a digital reality
+
+In Studio, choose **파일 → 디지털 현실 만들기…** to inspect objects, constraints and event order. Open `examples/processing.ndf` to see the stored checkpoint after three transfers. Choose **구조 검사** and **승인 후 시작** to start a new session. Opening a file never starts a simulation. The [guide](docs/nds/v30.0/) covers independent Windows packages and offline design changes.
 
 ## Keep a maintainable copy
 
