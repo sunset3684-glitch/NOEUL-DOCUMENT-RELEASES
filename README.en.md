@@ -1,10 +1,16 @@
 # NOEUL Document Studio & NDF
 
-[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.0) · [SHA-256](SHA256SUMS.txt)
+[한국어](README.md) · [Release notes](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.1) · [SHA-256](SHA256SUMS.txt)
 
-Choose **[Studio 29.0](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.0/Studio-29.0-Windows-x64-NDF24.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** to read, search and extract saved information. Both packages support NDF 24.0. Earlier builds with the same app version may lack this reader.
+Choose **[Studio 29.1](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.1/Studio-29.1-Windows-x64-NDF24.zip)** to edit documents and run calculations. It includes the Viewer. Choose the **[standalone Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** to read, search and extract saved information. Both packages support NDF 24.0. Earlier builds with the same app version may lack this reader.
 
 Extract the entire Windows x64 ZIP. Keep the executable beside its runtime folder. Start `run.bat` in Studio or `run-viewer.bat` in Viewer. The system needs Visual C++ v14 x64 runtime 14.51.36247.0 or later. Core features work offline.
+
+## Derive an application from a document
+
+In Studio 29.1, create a table with the headers **상품명**, **수량**, and **단가** (product, quantity and unit price). Add a row with **Notebook**, **12**, and **8**. Open **File → 독립 프로그램 만들기… → 현재 문서에서 설계 도출…**. Compare search, statistics and a proposed amount calculation. The last option returns 96. The proposal is labelled separately because the table contains no formula.
+
+Run the preview, review its inputs and limits, then approve the chosen design. Keep the original document with the saved design. Studio checks the source revision before building. A packaged application runs from its own copy.
 
 ## Build your first calculator
 

@@ -2,13 +2,13 @@
 
 **문서를 작성하고, 관계와 수치를 탐색하고, 필요한 정보만 꺼내 보세요.** Studio에서 편집한 NDF 파일을 독립 Viewer로 읽거나 Python SDK로 처리할 수 있습니다.
 
-[English](README.en.md)　·　[Studio 29.0 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.0)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 24 명세](docs/ndf/v24.0/)
+[English](README.en.md)　·　[Studio 29.1 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.1)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 24 명세](docs/ndf/v24.0/)
 
 ## 어떤 파일을 받으면 되나요?
 
 | 목적 | 다운로드 | 시작 방법 |
 |---|---|---|
-| 문서 편집·독립 프로그램 제작 | **[Studio 29.0](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.0/Studio-29.0-Windows-x64-NDF24.zip)** · 683 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
+| 문서 편집·독립 프로그램 제작 | **[Studio 29.1](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.1/Studio-29.1-Windows-x64-NDF24.zip)** · 683 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
 | 문서 열람·검색·추출 | **[Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** · 285 MiB | Viewer 폴더의 `run-viewer.bat` 실행 |
 | 프로그램에서 직접 읽고 쓰기 | **[NDF 24.0 SDK](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/NDF-24.0-SDK.zip)** · 435 KiB | Python 3.13에서 [예제 실행](docs/ndf/v24.0/SDK.md) |
 
@@ -16,7 +16,19 @@ Windows x64용 ZIP을 새 폴더에 모두 풀어 주세요. 실행 파일과 `_
 
 > **NDF 24 파일을 여는 경우**　앱 이름과 버전이 같아도 예전 빌드에서는 열리지 않을 수 있습니다. 위의 `NDF24.zip` 배포본을 사용하고 이전 Reader가 필요하면 원본을 보관하세요.
 
-## Studio 29.0으로 첫 계산기 만들기
+## 문서에서 프로그램 만들기
+
+Studio 29.1에서 표에 **상품명 · 수량 · 단가**를 열 제목으로 넣고 다음 행에 **노트 · 12 · 8**을 입력하세요. **파일 → 독립 프로그램 만들기… → 현재 문서에서 설계 도출…**에서 같은 표를 여러 목적으로 살펴볼 수 있습니다.
+
+| 보고 싶은 결과 | 고를 후보 | 확인할 점 |
+|---|---|---|
+| 노트가 포함된 행 | 표 목록 검색 | 검색어로 ‘노트’를 입력하세요. |
+| 열별 평균과 분산 | 통계 제안 | 선택한 열의 숫자를 확인하세요. |
+| 노트 12개의 금액 | 수량 × 단가 제안 | 기본값을 검산하면 96이 나옵니다. |
+
+곱셈식이 없는 표에서는 금액 계산을 **새 제안**으로 표시합니다. 입고나 발주를 자동으로 실행하지 않습니다. 후보를 검산하고 **선택한 설계 승인**을 누른 뒤 설계와 원본 문서를 함께 보관하세요. [원본이 바뀌었거나 검산이 안 될 때](HELP.md#원본과-설계-확인)
+
+## 직접 계산기 만들기
 
 1. **파일 → 독립 프로그램 만들기…**에서 **계산**을 선택하세요. **미리보기 → 실행**을 누르면 기본값으로 10 × 2 + 5 = 25가 나옵니다.
 2. 입력 이름과 기본값을 수정하세요. **검사**에서 연결과 파일 권한을 확인한 뒤 **다른 이름 저장**으로 설계 파일을 보관하세요.

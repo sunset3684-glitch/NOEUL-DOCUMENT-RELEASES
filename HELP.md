@@ -4,7 +4,7 @@
 
 ### 다운로드한 ZIP에서 실행 파일이 보이지 않습니다
 
-GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.0](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.0)에서 `Studio-29.0-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
+GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.1](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.1)에서 `Studio-29.1-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
 
 ### 다운로드한 파일을 확인하고 싶습니다
 
@@ -43,3 +43,12 @@ Studio 배포 ZIP을 전부 풀어 놓았는지 확인하세요. `genesis-runtim
 ### 새 버전에서 이전 데이터를 열고 싶습니다
 
 설계에서 NDF 데이터 열기와 새 파일 저장을 허용하세요. 미리보기에서는 파일 입출력을 제공하지 않습니다. 프로그램을 다시 만들 때 기존 설계를 열고 이름, 표시 방식과 버전만 바꿔 시작하세요. 새 설계를 선택하면 프로그램 ID가 달라집니다. 입력 키, 자료형, 단위, 선택지, 슬라이더 범위, 누적 상태 키가 달라지면 이전 파일을 불러올 수 없습니다. 원본은 보관하고 계산 결과는 새 파일에 저장하세요.
+
+
+## 원본과 설계 확인
+
+**원본에서 다시 도출하라는 메시지가 표시됩니다.** 먼저 설계를 만들 때 쓴 문서를 열고 해당 탭을 선택하세요. 문서가 바뀌었다면 최신 문서로 다시 분석하고 원래 입력과 결과가 유지되는지 확인하세요. 이전 설계와 사용자 데이터는 보관하세요.
+
+**검산 결과의 차이가 궁금합니다.** 원본 기준값 일치는 이번 기본 입력에서 대조가 끝났다는 뜻입니다. 기본값 실행 확인은 같은 입력을 비교할 원본 결과가 없다는 뜻입니다. 두 경우 모두 후보 선택과 빌드 승인은 별도로 진행합니다.
+
+**후보가 없습니다.** 원본 범위를 전체로, 목적을 미정으로 돌려놓고 제한 사유를 확인하세요. 보호 계약과 필요한 참조를 그대로 옮길 수 없는 도구는 생성 대상에서 제외됩니다. WEAVE와 시간 기록에서는 선택한 연결과 사건을 읽고 검색할 수 있습니다. 편집은 원본 문서에서 진행하세요.
