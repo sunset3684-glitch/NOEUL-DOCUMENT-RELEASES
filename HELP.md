@@ -4,14 +4,14 @@
 
 ### 다운로드한 ZIP에서 실행 파일이 보이지 않습니다
 
-GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.6)에서 `Studio-29.6-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
+GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.6)에서 `Studio-29.6-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v25.0)도 따로 받을 수 있습니다.
 
 ### 다운로드한 파일을 확인하고 싶습니다
 
 다운로드 폴더의 PowerShell에서 다음 명령을 실행합니다. 표시된 값을 [체크섬](SHA256SUMS.txt)의 같은 파일명 옆 값과 비교하세요. 값이 다르면 실행하지 말고 공식 릴리스에서 다시 받으세요.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Viewer-26.6-Windows-x64-NDF24.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Viewer-26.6-Windows-x64-NDF25.zip
 ```
 
 ### 실행 파일을 옮겼더니 프로그램이 열리지 않습니다
@@ -20,7 +20,7 @@ ZIP 전체를 새 폴더에 풀고 함께 들어 있는 배치 파일을 실행�
 
 ### 이전 버전에서 열리지 않습니다
 
-NDF 24를 지원하는 빌드를 사용하세요. 이전 버전으로 전달해야 한다면 원본을 보관하세요. 지원되는 V21·22 보존 사본은 원래 바이트로, V23은 지원되는 논리 레코드로 복원합니다. 일부 V24 전용 문서는 V23으로 내보낼 수 없습니다.
+NDF 25를 열려면 독립 Viewer의 NDF25 지원 빌드를 사용하세요. Studio 29.6은 NDF 24까지 지원합니다. [파일 검사 방법](docs/ndf/v25.0/SDK.md)을 참고하세요. 이전 버전으로 전달해야 한다면 원본을 보관하세요. 지원되는 V21·22 보존 사본은 원래 바이트로, V23은 지원되는 논리 레코드로 복원합니다. 일부 V24 전용 문서는 V23으로 내보낼 수 없습니다.
 
 ### 추출 파일로 다시 편집할 수 있나요?
 

@@ -2,19 +2,27 @@
 
 **문서를 작성하고, 관계와 수치를 탐색하고, 필요한 정보만 꺼내 보세요.** Studio에서 편집한 NDF 파일을 독립 Viewer로 읽거나 Python SDK로 처리할 수 있습니다.
 
-[English](README.en.md)　·　[Studio 29.6 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.6)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 24 명세](docs/ndf/v24.0/)
+[English](README.en.md)　·　[Studio 29.6 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.6)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 25 명세](docs/ndf/v25.0/)
 
 ## 어떤 파일을 받으면 되나요?
 
 | 목적 | 다운로드 | 시작 방법 |
 |---|---|---|
 | 문서 편집·독립 프로그램 제작 | **[Studio 29.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.6/Studio-29.6-Windows-x64-NDF24.zip)** · 707 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
-| 문서 열람·검색·추출 | **[Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** · 285 MiB | Viewer 폴더의 `run-viewer.bat` 실행 |
-| 프로그램에서 직접 읽고 쓰기 | **[NDF 24.0 SDK](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/NDF-24.0-SDK.zip)** · 435 KiB | Python 3.13에서 [예제 실행](docs/ndf/v24.0/SDK.md) |
+| 문서 열람·검색·추출 | **[Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v25.0/Viewer-26.6-Windows-x64-NDF25.zip)** · 286 MiB | Viewer 폴더의 `run-viewer.bat` 실행 |
+| 프로그램에서 직접 읽고 쓰기 | **[NDF 25.0 SDK](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v25.0/NDF-25.0-SDK.zip)** · 1.41 MiB | Python 3.13에서 [예제 실행](docs/ndf/v25.0/SDK.md) |
 
 Windows x64용 ZIP을 새 폴더에 모두 풀어 주세요. 실행 파일과 `_internal` 폴더는 함께 두세요. Visual C++ v14 x64 런타임 14.51.36247.0 이상이 필요합니다. 핵심 기능은 로그인 없이 오프라인으로 작동합니다.
 
-> **NDF 24 파일을 여는 경우**　앱 이름과 버전이 같아도 예전 빌드에서는 열리지 않을 수 있습니다. 위의 `NDF24.zip` 배포본을 사용하고 이전 Reader가 필요하면 원본을 보관하세요.
+**NDF 25 파일**은 위의 독립 Viewer에서 열 수 있습니다. Studio 29.6과 Studio에 동봉된 Viewer는 NDF 24까지 지원합니다.
+
+## NDF 25.0 · REALITY FORMAT
+
+Viewer에서 `examples/reality.ndf`를 열고 초기 상태와 마지막 체크포인트를 비교하세요. SOURCE에서 BUFFER로 20이 이동하고 총량 100은 그대로입니다. `business.ndf`에서는 전송 후 처리 전인 메시지를 확인할 수 있습니다.
+
+[파일 명세](docs/ndf/v25.0/)　·　[Python으로 읽기와 쓰기](docs/ndf/v25.0/SDK.md)　·　[읽기 전용 열람](docs/ndf/v25.0/Viewer.md)
+
+문서를 열어도 프로그램, 법칙과 사건이 실행되지 않습니다. 전체 정적 검사는 R3까지 지원합니다. SDK의 정수 참조 모형으로 별도로 재실행한 예제 세 건에서 R5를 확인했습니다.
 
 ## 내 프로그램을 직접 수정하고 다시 빌드하기
 
