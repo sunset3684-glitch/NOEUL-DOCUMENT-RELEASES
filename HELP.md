@@ -4,7 +4,7 @@
 
 ### 다운로드한 ZIP에서 실행 파일이 보이지 않습니다
 
-GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.2](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.2)에서 `Studio-29.2-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
+GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.3](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.3)에서 `Studio-29.3-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
 
 ### 다운로드한 파일을 확인하고 싶습니다
 
@@ -63,3 +63,12 @@ Studio 배포 ZIP을 전부 풀어 놓았는지 확인하세요. `genesis-runtim
 **기존 사용자 데이터가 보이지 않습니다.** 각 누적값은 독립적입니다. 입력이나 연결 구조가 달라지면 이전 세션을 자동으로 변환하지 않습니다. 기존 설계와 세션을 보관하세요. 모든 원본에서 공통으로 허용하는 세션 권한만 선택할 수 있습니다.
 
 **원본이 바뀌었습니다.** 원본 비교에서 새 파일을 선택하고 변경에 영향을 받는 연결을 확인하세요. 보관한 복제본은 자동으로 갱신되지 않습니다.
+
+
+## 프로그램 변환과 세션 이전
+
+**원본을 먼저 저장하세요.** 변환은 새 ID를 가진 프로그램을 만듭니다. 새 목적을 글로 쓰는 것만으로 검색이나 대출 기록 기능이 추가되지는 않습니다. 변환 방법과 필요한 연산을 직접 지정하세요.
+
+**변환 근거를 다시 확인하려면** 설계 창의 **열기**에서 변환 근거 NDF를 선택하세요. 독립 Viewer에서도 변경 내역을 읽을 수 있습니다.
+
+**세션 이전을 사용하려면** 원본과 대상에서 세션 열기 권한이 필요하며 대상에는 저장 권한도 있어야 합니다. 원본 설계와 세션을 선택한 뒤 추가 입력을 확인하고 별도 파일로 저장하세요. 대응된 입력과 누적 상태만 이전합니다. 이전 결과와 문서 리소스는 원본에 남습니다. 원본이 변경되었다면 해당 버전을 다시 열거나 새 계획을 검토하세요.
