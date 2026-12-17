@@ -4,7 +4,7 @@
 
 ### 다운로드한 ZIP에서 실행 파일이 보이지 않습니다
 
-GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.3](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.3)에서 `Studio-29.3-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
+GitHub의 **Code → Download ZIP**에는 문서와 데모가 들어 있습니다. [Studio 29.4](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.4)에서 `Studio-29.4-Windows-x64-NDF24.zip`을 선택하세요. [독립 Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/ndf-v24.0)도 따로 받을 수 있습니다.
 
 ### 다운로드한 파일을 확인하고 싶습니다
 
@@ -72,3 +72,12 @@ Studio 배포 ZIP을 전부 풀어 놓았는지 확인하세요. `genesis-runtim
 **변환 근거를 다시 확인하려면** 설계 창의 **열기**에서 변환 근거 NDF를 선택하세요. 독립 Viewer에서도 변경 내역을 읽을 수 있습니다.
 
 **세션 이전을 사용하려면** 원본과 대상에서 세션 열기 권한이 필요하며 대상에는 저장 권한도 있어야 합니다. 원본 설계와 세션을 선택한 뒤 추가 입력을 확인하고 별도 파일로 저장하세요. 대응된 입력과 누적 상태만 이전합니다. 이전 결과와 문서 리소스는 원본에 남습니다. 원본이 변경되었다면 해당 버전을 다시 열거나 새 계획을 검토하세요.
+
+
+## 상태와 반응
+
+**세션을 저장하려면** 기본 설계에서 데이터 열기와 저장을 허용한 다음 상태 규칙을 구성하세요. 생성된 프로그램에서 작업을 실행한 후 **새 NDF 저장**으로 새 파일을 만드세요. 다시 실행할 때 **데이터 열기**로 복원합니다. 완료된 명령은 자동으로 반복되지 않습니다.
+
+**실행이 막히면** 현재 상태와 이벤트 이력을 확인하세요. 잘못된 입력을 수정하고 복구한 뒤 실행하세요. 우선순위가 같은 규칙이 충돌하거나 반응이 반복될 경우 설계로 돌아가 조건을 구분하세요. 안정성 검사는 화면에 표시된 범위만 탐색합니다.
+
+**모델을 변경했다면** 기존 프로그램과 세션을 함께 보관하세요. 다른 모델의 세션을 강제로 불러오지 않습니다.

@@ -2,19 +2,28 @@
 
 **문서를 작성하고, 관계와 수치를 탐색하고, 필요한 정보만 꺼내 보세요.** Studio에서 편집한 NDF 파일을 독립 Viewer로 읽거나 Python SDK로 처리할 수 있습니다.
 
-[English](README.en.md)　·　[Studio 29.3 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.3)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 24 명세](docs/ndf/v24.0/)
+[English](README.en.md)　·　[Studio 29.4 릴리스](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/tag/nds-v29.4)　·　[영상 7편과 화면 22장](demos/)　·　[NDF 24 명세](docs/ndf/v24.0/)
 
 ## 어떤 파일을 받으면 되나요?
 
 | 목적 | 다운로드 | 시작 방법 |
 |---|---|---|
-| 문서 편집·독립 프로그램 제작 | **[Studio 29.3](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.3/Studio-29.3-Windows-x64-NDF24.zip)** · 683 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
+| 문서 편집·독립 프로그램 제작 | **[Studio 29.4](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/nds-v29.4/Studio-29.4-Windows-x64-NDF24.zip)** · 683 MiB | Studio 폴더의 `run.bat` 실행. Viewer도 포함됩니다. |
 | 문서 열람·검색·추출 | **[Viewer 26.6](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/Viewer-26.6-Windows-x64-NDF24.zip)** · 285 MiB | Viewer 폴더의 `run-viewer.bat` 실행 |
 | 프로그램에서 직접 읽고 쓰기 | **[NDF 24.0 SDK](https://github.com/sunset3684-glitch/NOEUL-DOCUMENT-RELEASES/releases/download/ndf-v24.0/NDF-24.0-SDK.zip)** · 435 KiB | Python 3.13에서 [예제 실행](docs/ndf/v24.0/SDK.md) |
 
 Windows x64용 ZIP을 새 폴더에 모두 풀어 주세요. 실행 파일과 `_internal` 폴더는 함께 두세요. Visual C++ v14 x64 런타임 14.51.36247.0 이상이 필요합니다. 핵심 기능은 로그인 없이 오프라인으로 작동합니다.
 
 > **NDF 24 파일을 여는 경우**　앱 이름과 버전이 같아도 예전 빌드에서는 열리지 않을 수 있습니다. 위의 `NDF24.zip` 배포본을 사용하고 이전 Reader가 필요하면 원본을 보관하세요.
+
+## 재고가 0이 되면 출고를 막는 프로그램 만들기
+
+1. **파일 → 독립 프로그램 만들기… → 상태와 반응…**을 열고 **재고 입출고와 부족 알림**을 선택합니다.
+2. 초기 수량 50, 부족 기준 20, 최대 수량 100으로 **검사 및 시뮬레이션**을 시작합니다.
+3. 30개를 출고하면 부족 상태가 됩니다. 남은 20개를 출고하면 출고 버튼이 잠깁니다. 5개를 입고하면 다시 출고할 수 있습니다.
+4. 규칙과 권한을 확인한 후 **상태 설계 승인**을 누릅니다. 새 프로그램은 초기 수량 50에서 시작합니다.
+
+[저장과 복구 방법](HELP.md#상태와-반응)을 확인하세요. 시뮬레이터에서는 파일 접근이 꺼져 있습니다.
 
 ## 기존 계산기의 입력 눈금 바꾸기
 
@@ -39,7 +48,7 @@ Windows x64용 ZIP을 새 폴더에 모두 풀어 주세요. 실행 파일과 `_
 
 ## 문서에서 프로그램 만들기
 
-Studio 29.3에서 표에 **상품명 · 수량 · 단가**를 열 제목으로 넣고 다음 행에 **노트 · 12 · 8**을 입력하세요. **파일 → 독립 프로그램 만들기… → 현재 문서에서 설계 도출…**에서 같은 표를 여러 목적으로 살펴볼 수 있습니다.
+Studio 29.4에서 표에 **상품명 · 수량 · 단가**를 열 제목으로 넣고 다음 행에 **노트 · 12 · 8**을 입력하세요. **파일 → 독립 프로그램 만들기… → 현재 문서에서 설계 도출…**에서 같은 표를 여러 목적으로 살펴볼 수 있습니다.
 
 | 보고 싶은 결과 | 고를 후보 | 확인할 점 |
 |---|---|---|
